@@ -6,10 +6,12 @@ import android.os.Handler;
 import android.os.Looper;
 import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
+import android.app.Activity;
+import android.content.Intent;
 
 import java.util.ArrayList;
 import java.util.Random;
+
 
 public class GameLogic {
 
@@ -105,10 +107,19 @@ public class GameLogic {
 
                 stopGame();
 
-                // Display the final score temporarily
-                Toast.makeText(context,
-                        "Game Over! Score: " + currentScore,
-                        Toast.LENGTH_LONG).show();
+                // Open the player information screen
+                Intent intent = new Intent(
+                        context, PlayerActivity.class);
+
+                // Pass the final score to PlayerActivity
+                intent.putExtra("FINAL_SCORE", currentScore);
+
+                context.startActivity(intent);
+
+                // Remove GameActivity from the back stack
+                if (context instanceof Activity) {
+                    ((Activity) context).finish();
+                }
             }
 
         }.start();
