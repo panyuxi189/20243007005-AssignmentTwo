@@ -126,7 +126,7 @@ public class GameLogic {
     }
 
     // Display a random mole every second
-    public void startMoleLoop() {
+    private void startMoleLoop() {
 
         moleRunnable = new Runnable() {
 
@@ -158,7 +158,7 @@ public class GameLogic {
     }
 
     // Stop the repeating mole task
-    public void stopMoleLoop() {
+    private void stopMoleLoop() {
 
         if (moleRunnable != null) {
             moleHandler.removeCallbacks(moleRunnable);
@@ -166,14 +166,14 @@ public class GameLogic {
     }
 
     // Show a mole at the selected position
-    public void showMole(int index) {
+    private void showMole(int index) {
 
         currentMoleIndex = index;
         moles.get(index).setVisible(true);
     }
 
     // Hide the current mole
-    public void hideMole() {
+    private void hideMole() {
 
         if (currentMoleIndex >= 0
                 && currentMoleIndex < moles.size()) {
@@ -183,7 +183,7 @@ public class GameLogic {
     }
 
     // Refresh the score display
-    public void updateScoreText() {
+    private void updateScoreText() {
 
         scoreTextView.setText("Score: " + currentScore);
     }
