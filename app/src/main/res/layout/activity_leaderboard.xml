@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FFFFFF">
+    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerInside" android:src="@drawable/img_wakamole_text" android:contentDescription="Whack-A-Mole"/>
+    <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:textAppearance="@style/TextAppearance.AppCompat.Headline" android:textColor="#6750A4" android:text="Leaderboard"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="9" android:layout_margin="20dp" android:orientation="vertical">
+        <TextView android:id="@+id/empty_scores" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="#555555" android:text="No scores yet" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/row_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/iv_leaderboard_avatar1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitCenter" android:contentDescription="@null"/>
+            <TextView android:id="@+id/tv_leaderboard_name1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:padding="0dp" android:maxLines="1" android:ellipsize="end" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+            <TextView android:id="@+id/tv_leaderboard_score1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:padding="10dp" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/iv_leaderboard_avatar2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitCenter" android:contentDescription="@null"/>
+            <TextView android:id="@+id/tv_leaderboard_name2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:padding="0dp" android:maxLines="1" android:ellipsize="end" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+            <TextView android:id="@+id/tv_leaderboard_score2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:padding="10dp" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/iv_leaderboard_avatar3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitCenter" android:contentDescription="@null"/>
+            <TextView android:id="@+id/tv_leaderboard_name3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:padding="0dp" android:maxLines="1" android:ellipsize="end" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+            <TextView android:id="@+id/tv_leaderboard_score3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:padding="10dp" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/iv_leaderboard_avatar4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitCenter" android:contentDescription="@null"/>
+            <TextView android:id="@+id/tv_leaderboard_name4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:padding="0dp" android:maxLines="1" android:ellipsize="end" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+            <TextView android:id="@+id/tv_leaderboard_score4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:padding="10dp" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/iv_leaderboard_avatar5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitCenter" android:contentDescription="@null"/>
+            <TextView android:id="@+id/tv_leaderboard_name5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:padding="0dp" android:maxLines="1" android:ellipsize="end" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+            <TextView android:id="@+id/tv_leaderboard_score5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:padding="10dp" android:textColor="#333333" android:textAppearance="@style/TextAppearance.AppCompat.Medium"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
